@@ -1,5 +1,8 @@
 # IoT-Based Real-Time Intravenous Fluid Monitoring & Flow Control System
 
+## Disclaimer
+**Author permission is required to use, reproduce, modify, or distribute this project and its source code. Please contact the authors for permission before using any part of this project.**
+
 ## Overview
 
 This project presents an **IoT-enabled Intravenous (IV) Fluid Monitoring and Flow Control System** designed to improve patient safety through real-time monitoring, automated flow regulation, and remote healthcare monitoring.
@@ -98,7 +101,5 @@ The project report describes higher LDR readings when the IV bag contained more 
 * Designed with affordability and resource-limited healthcare environments in mind
 
 
-
-## Disclaimer
-
-This project was developed as an **academic prototype** and is not intended for direct clinical use. Further validation, calibration, safety testing, and regulatory approval would be required before deployment in a medical environment.
+##NOTE
+This project was developed as an academic prototype and is not intended for direct clinical use. Further validation, calibration, safety testing, and regulatory approval would be required before deployment in a medical environment.
