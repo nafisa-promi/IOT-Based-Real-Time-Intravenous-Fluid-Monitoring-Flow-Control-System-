@@ -97,68 +97,7 @@ The project report describes higher LDR readings when the IV bag contained more 
 * Blynk-based monitoring and control
 * Designed with affordability and resource-limited healthcare environments in mind
 
-## Limitations
 
-* Laser-photodiode sensing can be affected by ambient lighting.
-* Different IV bag materials may affect sensor readings.
-* ESP32-based remote monitoring depends on Wi-Fi connectivity.
-* The LM35 and basic pulse sensor may not provide clinical-grade accuracy.
-* Further calibration and validation are required for medical applications.
-
-## Future Improvements
-
-* Use higher-accuracy medical-grade sensors
-* Improve fluid-level detection under different lighting conditions
-* Add accurate real-time flow-rate measurement
-* Improve offline operation during network failure
-* Develop a custom PCB
-* Improve the mechanical enclosure
-* Add advanced safety and fail-safe mechanisms
-* Improve sensor calibration and reliability
-
-## Project Team
-
-**Bangladesh University of Engineering and Technology (BUET)**
-**Department of Electrical and Electronic Engineering**
-**EEE 416 — Microprocessor and Embedded Systems Laboratory**
-
-* Mobashira Mehajabin Nomrota
-* Mushfiqur Rahman
-* Nabanita Sarker
-* Nafisa Anjum Promi
-
-## Repository Structure
-
-```text
-IoT-IV-Fluid-Monitoring/
-│
-├── README.md
-│
-├── Arduino_Code/
-│   └── main.ino
-│
-├── ESP32_Code/
-│   └── esp32_blynk.ino
-│
-├── Circuit/
-│   └── circuit_diagram.png
-│
-├── CAD_Design/
-│   ├── IV_Stand/
-│   └── Rack_and_Pinion/
-│
-├── Images/
-│   ├── prototype.jpg
-│   ├── sensors.jpg
-│   └── blynk_dashboard.jpg
-│
-└── Project_Report/
-    └── IV_Fluid_Monitoring_Project_Report.pdf
-```
-
-## Project Report
-
-The complete project report is available in the `Project_Report` folder.
 
 ## Disclaimer
 
